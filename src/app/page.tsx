@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect } from "react";
 import { tools } from "./data";
 import { Tool, priceLabels, priceColors, categories as allCategories, PriceTier } from "./types";
 
@@ -11,6 +11,14 @@ export default function Home() {
   const [selectedPrice, setSelectedPrice] = useState<PriceTier | null>(null);
   const [hasSearched, setHasSearched] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
+  const resultsRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (hasSearched && resultsRef.current) {
+      resultsRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }, [hasSearched, results]);
+
   const noResults = hasSearched && results?.length === 0;
 
   const doSearch = (q: string, cat: string | null, price: PriceTier | null) => {
@@ -39,17 +47,13 @@ export default function Home() {
   const handleCategoryClick = (cat: string) => {
     const next = selectedCategory === cat ? null : cat;
     setSelectedCategory(next);
-    if (query.trim() || next || selectedPrice) {
-      doSearch(query, next, selectedPrice);
-    }
+    doSearch(query, next, selectedPrice);
   };
 
   const handlePriceClick = (p: PriceTier) => {
     const next = selectedPrice === p ? null : p;
     setSelectedPrice(next);
-    if (query.trim() || selectedCategory || next) {
-      doSearch(query, selectedCategory, next);
-    }
+    doSearch(query, selectedCategory, next);
   };
 
   const clearAll = () => {
@@ -134,7 +138,7 @@ export default function Home() {
       </section>
 
       {/* 结果 */}
-      <section className="max-w-3xl mx-auto px-4 pb-16">
+      <section ref={resultsRef} className="max-w-3xl mx-auto px-4 pb-16">
         {noResults ? (
           <div className="text-center py-16 text-gray-400">
             <p className="text-base mb-1">没找到匹配的工具</p>

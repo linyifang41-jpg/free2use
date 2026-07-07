@@ -10,21 +10,28 @@ export interface Tool {
   alternativesTo: string[];
   chinaAccessible: boolean;
   eduEmailRequired: boolean;
+  /** 最近一次连通性检查结果，由维护脚本更新 */
+  lastCheckResult?: {
+    ok: boolean;
+    statusCode: number;
+    checkedAt: string; // ISO date
+    error?: string;
+  };
 }
 
 export type PriceTier = Tool["price"];
 
 export const categories = [
-  "办公套件",
-  "文档 & 写作",
-  "表格 & 数据",
-  "PPT & 演示",
-  "PDF & 文档处理",
-  "邮件 & 通讯",
-  "日程 & 任务",
-  "云盘 & 同步",
-  "协作 & 团队",
-  "AI 助手",
+  "办公 & 文档",
+  "写作 & 笔记",
+  "AI & 工具",
+  "设计 & 图片",
+  "开发 & 代码",
+  "视频 & 音频",
+  "存储 & 同步",
+  "生产力 & 协作",
+  "学习 & 教育",
+  "营销 & SEO",
 ] as const;
 
 export const priceLabels: Record<PriceTier, string> = {

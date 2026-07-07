@@ -1,0 +1,267 @@
+{
+  "checkedAt": "2026-07-06T11:48:01.020122+00:00",
+  "total": 37,
+  "ok": 31,
+  "fail": 6,
+  "results": [
+    {
+      "id": "wps-student",
+      "name": "WPS Office 学生版",
+      "url": "https://www.wps.cn/activity/student",
+      "httpCode": 404,
+      "ok": false
+    },
+    {
+      "id": "onlyoffice",
+      "name": "OnlyOffice",
+      "url": "https://www.onlyoffice.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "libreoffice",
+      "name": "LibreOffice",
+      "url": "https://www.libreoffice.org",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "google-docs",
+      "name": "Google Docs / Sheets / Slides",
+      "url": "https://docs.google.com",
+      "httpCode": 0,
+      "ok": false
+    },
+    {
+      "id": "石墨文档",
+      "name": "石墨文档",
+      "url": "https://shimo.im",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "腾讯文档",
+      "name": "腾讯文档",
+      "url": "https://docs.qq.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "钉钉文档",
+      "name": "钉钉文档（个人版）",
+      "url": "https://doc.dingtalk.com",
+      "httpCode": 404,
+      "ok": false
+    },
+    {
+      "id": "百度网盘文档",
+      "name": "百度网盘（文档功能）",
+      "url": "https://pan.baidu.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "latex-student",
+      "name": "Overleaf（学生版）",
+      "url": "https://www.overleaf.com/edu",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "ilovepdf",
+      "name": "iLovePDF",
+      "url": "https://www.ilovepdf.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "pdfgear",
+      "name": "PDFGear",
+      "url": "https://www.pdfgear.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "smallpdf-edu",
+      "name": "Smallpdf 教育版",
+      "url": "https://smallpdf.com/edu",
+      "httpCode": 404,
+      "ok": false
+    },
+    {
+      "id": "zotero",
+      "name": "Zotero",
+      "url": "https://www.zotero.org",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "typst",
+      "name": "Typst",
+      "url": "https://typst.app",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "calibre",
+      "name": "calibre",
+      "url": "https://calibre-ebook.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "微软 Office 网页版",
+      "name": "Microsoft 365 网页版",
+      "url": "https://www.office.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "drawio",
+      "name": "draw.io（diagrams.net）",
+      "url": "https://app.diagrams.net",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "processon",
+      "name": "ProcessOn",
+      "url": "https://www.processon.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "docsmall",
+      "name": "Docsmall",
+      "url": "https://docsmall.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "office-365-edu",
+      "name": "Microsoft 365 教育版",
+      "url": "https://www.microsoft.com/zh-cn/education/products/office",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "百度文库",
+      "name": "百度文库（免费文档）",
+      "url": "https://wenku.baidu.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "url": "https://obsidian.md",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "flomo",
+      "name": "Flomo",
+      "url": "https://flomoapp.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "logseq",
+      "name": "Logseq",
+      "url": "https://logseq.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "typora",
+      "name": "Typora",
+      "url": "https://typora.io",
+      "httpCode": 0,
+      "ok": false
+    },
+    {
+      "id": "yuque",
+      "name": "语雀",
+      "url": "https://www.yuque.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "simplenote",
+      "name": "Simplenote",
+      "url": "https://simplenote.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "url": "https://chat.deepseek.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi（月之暗面）",
+      "url": "https://kimi.moonshot.cn",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "coze",
+      "name": "Coze（扣子）",
+      "url": "https://www.coze.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "dify",
+      "name": "Dify",
+      "url": "https://dify.ai",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "通义千问",
+      "name": "通义千问",
+      "url": "https://tongyi.aliyun.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "canva-edu",
+      "name": "Canva 教育版",
+      "url": "https://www.canva.com/education/",
+      "httpCode": 403,
+      "ok": false
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "url": "https://www.figma.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "gimp",
+      "name": "GIMP",
+      "url": "https://www.gimp.org",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "master-go",
+      "name": "MasterGo",
+      "url": "https://mastergo.com",
+      "httpCode": 200,
+      "ok": true
+    },
+    {
+      "id": "photopea",
+      "name": "Photopea",
+      "url": "https://www.photopea.com",
+      "httpCode": 200,
+      "ok": true
+    }
+  ]
+}
